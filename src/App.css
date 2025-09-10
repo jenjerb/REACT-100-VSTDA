@@ -1,1 +1,181 @@
-/* Add your custom css here */
+body {
+  background:  #6A89CC;  /*set the page background color*/
+  min-height: 100vh;
+  margin: 0;
+  font-family: sans-serif;
+}
+
+h1 {                           /*sytling for the page heading*/
+  text-align: center;
+  color: #fcfcfc; /* Dark gray for high contrast */
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+.custom-line {
+    border-bottom: 4px solid white; 
+    width: 70%;                     
+    margin-left: 12rem;              
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+  }
+
+
+.app-layout {                   /*flex styling to have a left and right panel*/
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 1rem;
+}
+
+.left-panel {            /*to position the form on the left to add todos*/
+  flex: 1;
+  padding-left: 5rem;  /*Adjust the left panel to the right*/
+  margin-top: 1.5rem; /* Adjust the value to control how far down it moves */
+}
+
+.right-panel {           /*to position the todo list on the right to view/edit/update the items*/
+  flex: 1;
+  text-align: left;
+  align-self: flex-start;
+}
+
+
+
+/* --- Form styles --- */
+.form-group  {                            /*to style the background color/width/radius of the form*/
+  margin-bottom: 20px;
+  background-color: lightgray;  /*color of the form box backround*/
+  width: 400px;
+  border-radius: 8px;
+}
+
+
+.form-control,              /*styling for comment box input field also located on TodoForm file*/
+#priority {                 /*styling for the input fields (new todo text and priority dropdown)*/ 
+  border-radius: 5px;    
+  border: 1px solid #ced4da;    /*background color for the text input and select fields*/
+  padding: 6px;
+  width: 95%;
+  box-shadow: none; /* Remove default shadow on focus */
+}
+
+label {                   /*Header and label styling for the left panel form*/
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #282828;
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
+
+.form-wrapper {             /*positions the comment box and dropdown field to add a new todo (centers it)*/
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+
+/* --- Button style adjustment --- */
+.btn-primary {                                /*button styling also found on Todo Form file*/
+  background-color: #28a745 !important; /* Force the button color to lightgreen */
+  border-color: #28a745 !important;
+  font-weight: 600;
+  padding: 10px 15px;
+  border-radius: 5px;
+}
+
+.btn-primary:hover {
+  background-color: #218838 !important; /* A slightly darker green on hover */
+  border-color: #1e7e34 !important;
+}
+
+
+.priority-1 {              /*High Task*/
+  background-color: #cd7d7d; /* light red for high priority */
+  width: 560px;
+  height: 50px;
+}
+
+
+.priority-2 {      /*Medium Task*/
+  background-color: #ebd57a; /* light yellow for medium priority */
+  width: 560px;
+  height: 50px;
+}
+
+.priority-3 {     /*Low Task*/
+  background-color: #56ac6e; /* light green for low priority */
+  width: 560px;
+  height: 50px;
+  
+}
+
+
+.priority-label {        /*Labeling the listed todos as "High" "Med" or "Low" as text*/
+  font-weight: bold;
+  margin-left: 3px;     /*Placing the priority category text of "High, Med or Low" to the left*/
+  color: #555;          /*The color of the text of the words "High, Med or Low"*/
+  padding-right: 15px;
+}
+
+.todo-list-heading {       /*View Todos List Header Area, logic on app.jsx*/
+  margin-bottom: 0;
+  font-size: 1.5rem;
+  font-weight: bold;
+  background-color: #d7d2d2;
+  border-bottom: 2px solid #ccc;
+  padding: 10px;    /* pads the space around the words in the heading "View Todos" */
+  width: 550px;
+  border-radius: 8px 8px 0  0;  /*rounding the top 2 corners*/
+  padding-left: 0;
+  text-align: left;
+
+}
+
+.todo-list {                 /*associated logic is also in TodoList.jsx for the start message*/
+  margin-top: 0; /* remove any top margin */
+  padding-top: 0;
+  padding-left: 0;
+  margin-left: 0;
+
+}
+
+.startMessage {                /*dispaly style before any todos are populated*/
+ background-color: white;
+ width: 560px;
+ margin-top: -1rem;   /*Moves the message area up or down (lower moves it up, higher: down)*/
+
+}
+
+.todo-item {               /*positions the input text and edit & delete icons within the todo item view */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+.todo-actions {              /*positions the todo item text more towards the left in UI view  */
+  display: flex;
+  gap: 0.5rem;
+  margin-left: auto; /* pushes it to the right */
+}
+
+.todo-form {                  /*styles the edit/update todo form on the right after a new todo is created*/
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  background-color: #d2e9d4;
+  padding: 1rem;
+  width: 528px;
+}
+
+
+.description {             /* styles the input field to update existing todo items*/
+height: 175px;
+border-radius: 6px;
+border: 1px solid;
+}
+
+
+
